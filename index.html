@@ -65,7 +65,7 @@ nav ul a:hover,nav ul a.act{background:#ffffff14;color:#fff}
 @media(max-width:700px){#rail{display:none}#hud{inset-inline:12px auto;bottom:12px;min-width:0}}
 </style>
 <div id="rail"></div>
-<div id="hud" aria-live="polite"><b id="hudT">تحليل تباين الكثافة</b><span id="hudS">نموذج توضيحي</span></div>
+<div id="hud" aria-live="polite"><b id="hudT">تحليل تباين الكثافة</b><span id="hudS">مسح ليدار نشط</span></div>
 
 <style>
 main{position:relative;z-index:5}
@@ -92,7 +92,7 @@ main{position:relative;z-index:5}
 </style>
 <section class="sec s hero" id="top" data-k="0">
 <div style="max-width:760px">
-<span class="kick"><i></i>شركة تقنية جيولوجية سعودية</span>
+<span class="kick"><i></i>شركة رائدة في تقنيات التعدين</span>
 <h1>نرى عروق التمعدن <span>قبل أن يبدأ الحفر</span></h1>
 <p>نمسح مواقع التعدين بالليدار والدرونز، ونحلّل تباين وكثافة السحابة النقطية بنماذج ذكاء اصطناعي مطوّرة محلياً، لنحوّل البيانات الخام إلى خرائط تمعدن تنبؤية ومواقع حفر مؤكدة.</p>
 <a class="cta" href="#s1">ابدأ الرحلة تحت السطح</a><a class="ghost" href="#services">خدماتنا</a>
@@ -269,7 +269,7 @@ document.getElementById('rail').innerHTML=SECS.map((s,i)=>`<a href="#${s.id}" ar
 const dots=[...document.querySelectorAll('#rail a')];
 let cur=-1;
 function setCur(i){if(i==cur)return;cur=i;dots.forEach((d,j)=>d.classList.toggle('on',j==i));
-document.getElementById('hudT').textContent=HUD[i][0];document.getElementById('hudS').textContent=HUD[i][1]+' · نموذج توضيحي'}
+document.getElementById('hudT').textContent=HUD[i][0];document.getElementById('hudS').textContent=HUD[i][1]}
 window.GEO={SECS,setCur};
 }
 </script>
